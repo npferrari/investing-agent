@@ -1,17 +1,1 @@
-[
-  {
-    "action": "SELL",
-    "decision_price": 425.55,
-    "decision_quote": {
-      "ask": 472.43,
-      "bid": 425.55,
-      "timestamp": "2026-12-04 21:00:00.019495+00:00"
-    },
-    "order_id": "49e48aa2-007a-4163-99cc-db758e503045",
-    "order_value": 133.95,
-    "sleeve": "MOMENTUM",
-    "submitted_at": "2026-12-04T23:36:08.362325+00:00",
-    "symbol": "MSFT",
-    "usd_amount": 133.950391
-  }
-]
+[]
