@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "action": "SELL",
+    "decision_price": 140.97,
+    "decision_quote": {
+      "ask": 0.0,
+      "bid": 140.97,
+      "timestamp": "2026-12-15 21:00:02.202248+00:00"
+    },
+    "order_id": "34de988b-39fc-48b5-b4f6-aeab1ba69272",
+    "order_value": 84.42,
+    "sleeve": "MOMENTUM",
+    "submitted_at": "2026-12-16T06:01:36.462706+00:00",
+    "symbol": "XOM",
+    "usd_amount": 84.424321
+  }
+]
