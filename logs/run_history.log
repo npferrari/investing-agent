@@ -613,3 +613,4 @@
 2026-12-25T18:51:48.289373+00:00 env=paper type=light_run regime=RISK_ON breaker=TRADING_OK candidates=0 approved=0 rejected=0 submitted=0 execution_rejected=0 fills_reconciled=0 fills_failed=0 fallback_hold=4 token_budget_warn=0 sweep_events=2 positions=4 equity=4885.29
 2026-12-25T21:44:33.250627+00:00 env=paper type=token_usage run_mode=LIGHT model=claude-haiku-4-5 input=0 output=0 cache_read=0 cache_write=0
 2026-12-25T21:44:33.491459+00:00 env=paper type=light_run regime=RISK_ON breaker=TRADING_OK candidates=0 approved=0 rejected=0 submitted=0 execution_rejected=0 fills_reconciled=0 fills_failed=0 fallback_hold=4 token_budget_warn=0 sweep_events=2 positions=4 equity=4885.29
+2026-12-26T03:09:06.273417+00:00 env=paper type=full_run regime=RISK_ON breaker=TRADING_OK candidates=0 approved=0 rejected=0 submitted=0 execution_rejected=0 fills_reconciled=0 fills_failed=0 fallback_hold=1 token_budget_warn=0 sweep_events=2 positions=4 equity=4885.29
