@@ -636,3 +636,5 @@
 2027-01-01T03:52:31.439121+00:00 env=paper type=full_run regime=RISK_OFF breaker=TRADING_OK candidates=0 approved=0 rejected=0 submitted=0 execution_rejected=0 fills_reconciled=0 fills_failed=0 fallback_hold=1 token_budget_warn=0 sweep_events=2 positions=4 equity=4885.29
 2027-01-01T20:04:49.405995+00:00 env=paper type=token_usage run_mode=LIGHT model=claude-haiku-4-5 input=0 output=0 cache_read=0 cache_write=0
 2027-01-01T20:04:49.454649+00:00 env=paper type=light_run regime=RISK_OFF breaker=TRADING_OK candidates=0 approved=0 rejected=0 submitted=0 execution_rejected=0 fills_reconciled=0 fills_failed=0 fallback_hold=4 token_budget_warn=0 sweep_events=2 positions=4 equity=4885.29
+2027-01-01T22:30:27.459040+00:00 env=paper type=token_usage run_mode=LIGHT model=claude-haiku-4-5 input=0 output=0 cache_read=0 cache_write=0
+2027-01-01T22:30:27.542751+00:00 env=paper type=light_run regime=RISK_OFF breaker=TRADING_OK candidates=0 approved=0 rejected=0 submitted=0 execution_rejected=0 fills_reconciled=0 fills_failed=0 fallback_hold=4 token_budget_warn=0 sweep_events=2 positions=4 equity=4885.29
